@@ -51,7 +51,7 @@
         "ext-mbstring": "*",
         "esi/clock": "^1.1",
         "ralouphie/getallheaders": "^3.0",
-        "voku/portable-ascii": "^2.1"
+        "voku/portable-ascii": "^3.0"
     },
     "require-dev": {
         "esi/phpunit-coverage-check": "^2.0 || ^3.1",
