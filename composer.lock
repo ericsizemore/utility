@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f91fec9ea17ab09d2eca9dc67bf8eb0a",
+    "content-hash": "4af96cb22e902ece7ecf4b1f1f3de713",
     "packages": [
         {
             "name": "esi/clock",
@@ -268,23 +268,24 @@
         },
         {
             "name": "voku/portable-ascii",
-            "version": "2.1.2",
+            "version": "3.1.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/voku/portable-ascii.git",
-                "reference": "50c513ec5ab7a47b81b6fce04a61eba791f37f55"
+                "reference": "4a9461d70717925e7b374f7a50dd0398afdac64a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/50c513ec5ab7a47b81b6fce04a61eba791f37f55",
-                "reference": "50c513ec5ab7a47b81b6fce04a61eba791f37f55",
+                "url": "https://api.github.com/repos/voku/portable-ascii/zipball/4a9461d70717925e7b374f7a50dd0398afdac64a",
+                "reference": "4a9461d70717925e7b374f7a50dd0398afdac64a",
                 "shasum": ""
             },
             "require": {
-                "php": ">=7.1.0"
+                "php": ">=7.1.0",
+                "voku/portable-ascii-mapping-data": "^1.0.2"
             },
             "require-dev": {
-                "phpunit/phpunit": "~8.5 || ~9.6 || ~10.5 || ~11.5"
+                "phpunit/phpunit": "~7.5 || ~8.5 || ~9.6 || ~10.5 || ~11.5"
             },
             "suggest": {
                 "ext-intl": "Use Intl for transliterator_transliterate() support"
@@ -314,7 +315,7 @@
             ],
             "support": {
                 "issues": "https://github.com/voku/portable-ascii/issues",
-                "source": "https://github.com/voku/portable-ascii/tree/2.1.2"
+                "source": "https://github.com/voku/portable-ascii/tree/3.1.6"
             },
             "funding": [
                 {
@@ -338,8 +339,55 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-27T14:30:30+00:00",
-            "published-time": "2026-12-27T15:45:28+00:00"
+            "time": "2026-12-27T12:03:19+00:00",
+            "published-time": "2026-12-27T12:22:14+00:00"
+        },
+        {
+            "name": "voku/portable-ascii-mapping-data",
+            "version": "1.0.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/voku/portable-ascii-mapping-data.git",
+                "reference": "8ad385f78df1d590611a0c5e58d29e0b4fb96f3c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/voku/portable-ascii-mapping-data/zipball/8ad385f78df1d590611a0c5e58d29e0b4fb96f3c",
+                "reference": "8ad385f78df1d590611a0c5e58d29e0b4fb96f3c",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.1.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.0.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Voku\\PortableAsciiMappingData\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Lars Moelleken",
+                    "homepage": "https://www.moelleken.org/"
+                }
+            ],
+            "description": "Lazy Unicode transliteration banks for portable-ascii.",
+            "homepage": "https://github.com/voku/portable-ascii-mapping-data",
+            "support": {
+                "issues": "https://github.com/voku/portable-ascii-mapping-data/issues",
+                "source": "https://github.com/voku/portable-ascii-mapping-data"
+            },
+            "time": "2026-12-24T12:18:30+00:00",
+            "published-time": "2026-12-24T17:08:14+00:00"
         }
     ],
     "packages-dev": [
